@@ -1,0 +1,14 @@
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\bin\Debug\net10.0\segundo_exemplo.exe
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\bin\Debug\net10.0\segundo_exemplo.deps.json
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\bin\Debug\net10.0\segundo_exemplo.runtimeconfig.json
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\bin\Debug\net10.0\segundo_exemplo.dll
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\bin\Debug\net10.0\segundo_exemplo.pdb
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\obj\Debug\net10.0\segundo_exemplo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\obj\Debug\net10.0\segundo_exemplo.AssemblyInfoInputs.cache
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\obj\Debug\net10.0\segundo_exemplo.AssemblyInfo.cs
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\obj\Debug\net10.0\segundo_exemplo.csproj.CoreCompileInputs.cache
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\obj\Debug\net10.0\segundo_exemplo.dll
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\obj\Debug\net10.0\refint\segundo_exemplo.dll
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\obj\Debug\net10.0\segundo_exemplo.pdb
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\obj\Debug\net10.0\segundo_exemplo.genruntimeconfig.cache
+C:\Users\54144147851\Desktop\code_backend\segundo_exemplo\obj\Debug\net10.0\ref\segundo_exemplo.dll

@@ -1,0 +1,28 @@
+Program.cs
+
+
+dotnet run - aparece o que tem no Program.cs
+
+string - trabalhar com texto
+
+.Trim(); - corta os espaços brancos e ele só tira das extremidades 
+
+.Length - quantos caracteres tem
+
+.Replace - procura e faz a substituição de algo
+
+.Contains... - contém algo que eu estou procurando em tudo
+
+Console - aparece as coisas no terminal
+
+Bool - falso verdadeiro
+
+StartsWith - se começa com aquilo
+
+EndsWith - procura se termina com aquilo
+
+Console.WriteLine - quando algo for digitado, se possível ler o que está escrito
+
+string? - pode ser ou não 
+
+(tudo que é digitado no terminal é lido como texto, mesmo se for número)

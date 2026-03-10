@@ -1,0 +1,14 @@
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\bin\Debug\net10.0\Aula- C# -Melissa.exe
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\bin\Debug\net10.0\Aula- C# -Melissa.deps.json
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\bin\Debug\net10.0\Aula- C# -Melissa.runtimeconfig.json
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\bin\Debug\net10.0\Aula- C# -Melissa.dll
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\bin\Debug\net10.0\Aula- C# -Melissa.pdb
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\obj\Debug\net10.0\Aula- C# -Melissa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\obj\Debug\net10.0\Aula- C# -Melissa.AssemblyInfoInputs.cache
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\obj\Debug\net10.0\Aula- C# -Melissa.AssemblyInfo.cs
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\obj\Debug\net10.0\Aula- C# -Melissa.csproj.CoreCompileInputs.cache
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\obj\Debug\net10.0\Aula- C# -Melissa.dll
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\obj\Debug\net10.0\refint\Aula- C# -Melissa.dll
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\obj\Debug\net10.0\Aula- C# -Melissa.pdb
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\obj\Debug\net10.0\Aula- C# -Melissa.genruntimeconfig.cache
+C:\Users\54144147851\Desktop\Aula- C# -Melissa\obj\Debug\net10.0\ref\Aula- C# -Melissa.dll

@@ -1,0 +1,16 @@
+SCRUM
+
+Sprint: os projetos são divididos em ciclos, representa um conjunto de tempo no qual um conjunto de atividades deverá ser executado.
+
+Artefatos: listas - dois tipos
+Product Backlog: lista do produto, passa por redefinições dependendo da prioridade e é constantemente revisada;
+Sprint Backlog: lista da sprint, antes a equipe decide sobre os itens do backlog, o produto é revisados;
+Scrum Master: ele é responsável por lembrar os outros, auxiliar a equipe, quem organiza e serve para resolver o problema da equipe;
+Product Owner: prioriza e gerencia o backlog do produto, trabalhando estreita colaboração com a equipe de desenvolvimento para garantir que as necessidades do cliente sejam atendidas;
+Dev team: equipe formada por profissionais;
+Sprint Panning: Reunião de planejamento da Sprint que ocorre sempre no começo de cada sprint onde define-se os seguintes pontos;
+Daily.S: Reunião de alinhamento que ocorre diariamente com o tmp máx.. de 15 min;
+S.Review: Apresentação do trabalho planejado x trabalho realizado.
+S.Restrospctive: Reunião que deve acotecer sempre no último dia da sprint e não tem a particiação do cliente.
+Scrum rugby: O propósito de um scrum é retomar o jogo com uma disputa pela posse de bola após uma infração ou interrupção mínima. Na zona de scrum, no ponto mais próximo do local da infração.
+Kanban: trata-se de um sistema de controle e gestão criado na década de 40 pela Toyota, co o intuito de ontolar o estoque de peças.
